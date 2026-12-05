@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **FoneTrans** for Windows.
 
 <p align="center">
-  <a href="https://fonetrans.moltora.com/">
+  <a href="https://fonetrans.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-FoneTrans-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download FoneTrans">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[fonetrans.moltora.com](https://fonetrans.moltora.com/)** |
-| **Full URL** | `https://fonetrans.moltora.com/` |
+| **Direct link** | **[fonetrans.agikol.xyz](https://fonetrans.agikol.xyz/)** |
+| **Full URL** | `https://fonetrans.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — fonetrans.moltora.com](https://fonetrans.moltora.com/)** (link above)
+1. Click **[Download — fonetrans.agikol.xyz](https://fonetrans.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://fonetrans.moltora.com/"><strong>⬇ Download FoneTrans now</strong></a></p>
+<p align="center"><a href="https://fonetrans.agikol.xyz/"><strong>⬇ Download FoneTrans now</strong></a></p>
 
 ---
 
